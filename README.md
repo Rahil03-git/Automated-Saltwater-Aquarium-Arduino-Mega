@@ -11,7 +11,7 @@
   <img alt="Arduino Mega" src="https://img.shields.io/badge/Arduino-Mega%202560-00979D?logo=arduino&logoColor=white">
   <img alt="C++" src="https://img.shields.io/badge/C%2FC%2B%2B-firmware-00599C?logo=cplusplus&logoColor=white">
   <img alt="Tests" src="https://img.shields.io/badge/host%20tests-200%20checks-brightgreen">
-  <img alt="Status" src="https://img.shields.io/badge/Status-Academic%20project-blue">
+  <img alt="Status" src="https://img.shields.io/badge/Status-Academic%20project-brightgreen">
 </p>
 
 <table align="center">
