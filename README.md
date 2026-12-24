@@ -1,5 +1,11 @@
 <h1 align="center">Automated Saltwater Aquarium</h1>
-<h3 align="center">Arduino Mega controller for monitoring, feeding, lighting, water top-up and safety alerts</h3>
+<h3 align="center">Automated Feeding, Water pH, Level, Lighting, Temperature, and Live Display Alert System</h3>
+
+<p align="center">
+  Arduino Mega controller for monitor, feed, light the water lives in filled-watered aquarium<br>  
+  with water top-up and safety alerts through pH control by PH-4502C module, water-level control<br>
+  by ultrasonic sensor + pump top-up with hysteresis, automatic feeding, and lighting control.
+</p>
 
 <p align="center">
   <img alt="Arduino Mega" src="https://img.shields.io/badge/Arduino-Mega%202560-00979D?logo=arduino&logoColor=white">
